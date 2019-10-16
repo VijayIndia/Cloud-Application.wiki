@@ -1,10 +1,10 @@
 Welcome to the ElasticSearch wiki!
 
-There are 2 types of ElasticSearch
+There are 2 types of Search
 
 		i)Full-Text Search
 		ii)Partial Text Search
-The boolean operations such as Not,And,Or are supported in ElasticSearch.The following are the mappings between boolean Operations-ElasticSearch Keywords.
+The boolean operations such as Not,And,Or are supported in ElasticSearch. The following are the mappings between boolean Operations-ElasticSearch Keywords.
 
 		i)And-must
 		ii)Or-should
